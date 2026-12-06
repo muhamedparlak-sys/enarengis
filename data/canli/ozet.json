@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-06T11:53:37.665574+03:00",
+ "guncelleme": "2026-12-06T20:54:21.850989+03:00",
  "durum": {
   "elektrik_uretim": {
    "ok": true,
-   "kayit": 35
+   "kayit": 44
   },
   "elektrik_tuketim": {
    "ok": true,
-   "kayit": 35
+   "kayit": 44
   },
   "elektrik_tahmin": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "gaz_giris_gercek": {
    "ok": true,
-   "kayit": 6
+   "kayit": 7
   },
   "gaz_cikis_gercek": {
    "ok": true,
-   "kayit": 6
+   "kayit": 7
   },
   "gaz_max_giris": {
    "ok": true,
@@ -31,11 +31,11 @@
   },
   "gaz_depo_aktarim": {
    "ok": true,
-   "kayit": 6
+   "kayit": 7
   },
   "gaz_sistem_stok": {
    "ok": true,
-   "kayit": 6
+   "kayit": 7
   }
  }
 }
