@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-18T00:15:27.183897+03:00",
+ "guncelleme": "2026-12-18T03:45:36.746733+03:00",
  "durum": {
   "elektrik_uretim": {
    "ok": true,
-   "kayit": 23
+   "kayit": 27
   },
   "elektrik_tuketim": {
    "ok": true,
-   "kayit": 23
+   "kayit": 27
   },
   "elektrik_tahmin": {
    "ok": true,
