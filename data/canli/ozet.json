@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-26T16:08:35.134071+03:00",
+ "guncelleme": "2026-12-26T21:06:14.796768+03:00",
  "durum": {
   "elektrik_uretim": {
    "ok": true,
-   "kayit": 39
+   "kayit": 44
   },
   "elektrik_tuketim": {
    "ok": true,
-   "kayit": 39
+   "kayit": 44
   },
   "elektrik_tahmin": {
    "ok": true,
@@ -31,7 +31,7 @@
   },
   "gaz_depo_aktarim": {
    "ok": true,
-   "kayit": 6
+   "kayit": 7
   },
   "gaz_sistem_stok": {
    "ok": true,
